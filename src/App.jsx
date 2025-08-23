@@ -5,6 +5,7 @@ import Navbar from "./components/common/Navbar";
 import Footer from "./components/common/Footer";
 import Home from "./pages/Home"; // ✅ usually Pages are in /pages not /assets
 import About from "./Pages/About";
+import Contact from "./components/home/Contact";
 
 
 const MainLayout = () => {
@@ -23,7 +24,8 @@ const router = createBrowserRouter([
     element: <MainLayout />,
     children: [
       { path: "/", element: <Home /> },
-      {path:"/about",element:<About/>}
+      {path:"/about",element:<About/>},
+      {path:"/contact",element:<Contact/>}
     ],
   },
 ]);
