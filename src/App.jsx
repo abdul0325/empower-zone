@@ -4,11 +4,7 @@ import Navbar from "./components/common/Navbar";
 import Footer from "./components/common/Footer";
 import Home from "./pages/Home";
 import About from "./Pages/About";
-<<<<<<< HEAD
-import Contact from "./components/home/Contact";
-=======
 import Services from "./Pages/Services";
->>>>>>> 59b860abd20d80d6f8a4cb0a571293ccaf18af6f
 
 
 import Contact from "./components/ContactCom/Cantact";
@@ -35,10 +31,6 @@ const router = createBrowserRouter([
     element: <MainLayout />,
     children: [
       { path: "/", element: <Home /> },
-<<<<<<< HEAD
-      {path:"/about",element:<About/>},
-      {path:"/contact",element:<Contact/>}
-=======
 
       // ✅ Both versions of About, Services, ContactPage & Contact included
       { path: "/about", element: <About /> },
@@ -52,7 +44,6 @@ const router = createBrowserRouter([
       { path: "/privacy-policy", element: <PrivacyPolicy /> },
       { path: "/terms-of-service", element: <TermsOfService /> },
       { path: "/accessibility", element: <AccessibilityPage /> },
->>>>>>> 59b860abd20d80d6f8a4cb0a571293ccaf18af6f
     ],
   },
 ]);
