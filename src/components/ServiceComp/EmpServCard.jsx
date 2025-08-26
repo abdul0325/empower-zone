@@ -1,5 +1,6 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import AOS from "aos";
 
 const ServCard = [
   {
@@ -65,13 +66,13 @@ const ServCard = [
 ];
 
 const EmpServCard = () => {
-    useEffect(()=>{
-        AOS.init({
-            duration:1000,
-            once:true,
-            offset:100,
-        })
-    })
+     useEffect(() => {
+    AOS.init({
+      duration: 1000,
+      once: true,
+      offset: 100,
+    });
+  }, []);
   return (
     <div className="min-h-screen px-6 py-16 bg-white">
       <div className="max-w-6xl mx-auto">
